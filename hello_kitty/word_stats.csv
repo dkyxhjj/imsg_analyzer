@@ -1,0 +1,4 @@
+person,distinct_words,total_words,type_token_ratio
+Me,3399,22384,0.1518
+Person A,2387,13140,0.1817
+Person B,2765,18686,0.148
